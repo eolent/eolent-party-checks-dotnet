@@ -29,6 +29,8 @@ public sealed class ManifestOperationsTests
         });
         builder.Services.AddEolentListQueries();
         using var app = builder.Build();
+        // Parties is mapped too, so that the check covers both manifests and no problem has to be left out.
+        app.MapEolentParties();
         app.MapEolentPartyChecks();
         var operations = OpenApiDocument.Operations(((IEndpointRouteBuilder)app).DataSources);
 
@@ -39,8 +41,8 @@ public sealed class ManifestOperationsTests
         }
 
         var catalog = app.Services.GetRequiredService<IModuleCatalog>();
-        var problems = ManifestOperations.Check(operations, catalog).Where(p => !p.Contains("parties", StringComparison.Ordinal) || p.Contains("party-checks", StringComparison.Ordinal)).ToList();
+        var problems = ManifestOperations.Check(operations, catalog);
         Assert.True(problems.Count == 0, string.Join(Environment.NewLine, problems));
-        Assert.Equal(Expected, operations.Select(static o => o.OperationId).Order(StringComparer.Ordinal));
+        Assert.Equal(Expected, operations.Select(static o => o.OperationId).Where(static id => id.StartsWith("partyChecks", StringComparison.Ordinal)).Order(StringComparer.Ordinal));
     }
 }
