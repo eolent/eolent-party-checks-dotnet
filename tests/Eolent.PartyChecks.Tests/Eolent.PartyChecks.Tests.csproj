@@ -11,6 +11,7 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" />
     <PackageReference Include="xunit" />
     <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="Eolent.Parties" />
   </ItemGroup>
 
   <ItemGroup>
@@ -21,6 +22,11 @@
     <PackageReference Include="Eolent.Kernel.Testing.Data.SqlServer" />
     <!-- The architecture rules as a library (ArchitectureTests); GeneratePathProperty gives the folder of the package, whose layer rule files are copied next to the tests. -->
     <PackageReference Include="Eolent.Architecture" GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Shared\PartyChecksContract\*.cs" LinkBase="PartyChecksContract" />
+    <None Include="recorded/**/*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

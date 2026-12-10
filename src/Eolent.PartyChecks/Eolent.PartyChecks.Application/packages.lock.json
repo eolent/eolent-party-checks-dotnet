@@ -31,6 +31,12 @@
           "PublicHoliday": "4.0.2"
         }
       },
+      "Eolent.Parties.Contracts": {
+        "type": "Direct",
+        "requested": "[0.2.0-alpha.6, )",
+        "resolved": "0.2.0-alpha.6",
+        "contentHash": "6swogaE8Tl78z+incEA6HIDrk+C6o+wuER207dkWOZv9yn3hEyadzAudoXsxmTBtiISoikwxeIPzLGzbnffQvg=="
+      },
       "Cronos": {
         "type": "Transitive",
         "resolved": "0.13.0",

@@ -1,1 +1,3 @@
-{}
+{
+  "PartyChecks.Check.CompanyNotActive.Detail": "Firma je deaktivovaná nebo vymazaná a nelze ji ověřit."
+}
