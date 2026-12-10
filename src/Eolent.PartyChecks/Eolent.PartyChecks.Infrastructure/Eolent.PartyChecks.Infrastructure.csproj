@@ -7,6 +7,7 @@
 
   <ItemGroup>
     <PackageReference Include="Eolent.Kernel.Data" />
+    <PackageReference Include="Eolent.Kernel.Http" />
     <ProjectReference Include="..\Eolent.PartyChecks.Application\Eolent.PartyChecks.Application.csproj" />
     <ProjectReference Include="..\Eolent.PartyChecks.Domain\Eolent.PartyChecks.Domain.csproj" />
   </ItemGroup>

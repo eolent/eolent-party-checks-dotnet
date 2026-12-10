@@ -10,6 +10,161 @@
       "versionRange": ">=0.2.0-alpha.6 <0.3.0"
     }
   ],
+  "permissions": [
+    {
+      "name": "PartyChecks.Checks",
+      "displayName": "Party checks"
+    },
+    {
+      "name": "PartyChecks.Checks.Read",
+      "displayName": "See the checks of companies",
+      "parent": "PartyChecks.Checks"
+    },
+    {
+      "name": "PartyChecks.Checks.Run",
+      "displayName": "Check a company now",
+      "parent": "PartyChecks.Checks"
+    },
+    {
+      "name": "PartyChecks.Jobs",
+      "displayName": "Party check jobs"
+    },
+    {
+      "name": "PartyChecks.Jobs.Run",
+      "displayName": "Start the retry and the re-check by hand",
+      "parent": "PartyChecks.Jobs"
+    }
+  ],
+  "settings": [
+    {
+      "name": "PartyChecks.Providers",
+      "displayName": "Registers used",
+      "description": "The registers the tenant uses, comma-separated: vies, ares. Empty, the default, switches every call off.",
+      "valueType": "string",
+      "default": "",
+      "scope": "tenant"
+    },
+    {
+      "name": "PartyChecks.Recheck.Enabled",
+      "displayName": "Check old results again",
+      "valueType": "boolean",
+      "default": false,
+      "scope": "tenant"
+    },
+    {
+      "name": "PartyChecks.Recheck.Days",
+      "displayName": "Check again after this many days",
+      "valueType": "integer",
+      "default": 30,
+      "scope": "tenant"
+    },
+    {
+      "name": "PartyChecks.Vies.BaseAddress",
+      "displayName": "VIES address",
+      "valueType": "string",
+      "default": "https://ec.europa.eu/taxation_customs/vies/rest-api/"
+    },
+    {
+      "name": "PartyChecks.Ares.BaseAddress",
+      "displayName": "ARES address",
+      "valueType": "string",
+      "default": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/"
+    }
+  ],
+  "entities": [
+    {
+      "name": "PartyCheck",
+      "description": "One question to one register about one number of one company, and the answer. Not audited: a row records itself, is written once, and an audit copy would outlive the erasure of the company.",
+      "tenancy": "tenantScoped",
+      "auditing": false
+    }
+  ],
+  "events": [
+    {
+      "name": "party-checks.check.invalidated",
+      "direction": "publishes",
+      "entity": "PartyCheck",
+      "description": "A number that a register said was valid is now said to be invalid. No name or address."
+    },
+    {
+      "name": "parties.company.created",
+      "direction": "subscribes",
+      "description": "The numbers of the new company are checked."
+    },
+    {
+      "name": "parties.company.updated",
+      "direction": "subscribes",
+      "description": "A changed number is checked."
+    },
+    {
+      "name": "parties.company.erased",
+      "direction": "subscribes",
+      "description": "The number, name, address and error text are removed from the company's checks."
+    }
+  ],
+  "jobs": [
+    {
+      "name": "PartyChecks.Retry",
+      "displayName": "Ask the registers again where they could not answer",
+      "schedule": {
+        "cron": "10 * * * *",
+        "timeZone": "UTC"
+      },
+      "tenancy": "perTenant",
+      "timeout": "PT30M",
+      "retry": {
+        "maxAttempts": 3,
+        "backoff": "PT5M"
+      },
+      "missedRuns": "runOnce",
+      "runPermission": "PartyChecks.Jobs.Run"
+    },
+    {
+      "name": "PartyChecks.Recheck",
+      "displayName": "Check old results again",
+      "schedule": {
+        "cron": "30 2 * * *",
+        "timeZone": "UTC"
+      },
+      "tenancy": "perTenant",
+      "timeout": "PT1H",
+      "retry": {
+        "maxAttempts": 3,
+        "backoff": "PT15M"
+      },
+      "missedRuns": "runOnce",
+      "runPermission": "PartyChecks.Jobs.Run"
+    }
+  ],
+  "operations": [
+    {
+      "operationId": "partyChecksCompaniesGet",
+      "method": "GET",
+      "path": "/api/v1/companies/{companyId}/party-checks",
+      "description": "The newest check of a company per register, and the registers that a check started now would ask.",
+      "permission": "PartyChecks.Checks.Read",
+      "tenancy": "tenantScoped",
+      "entity": "PartyCheck"
+    },
+    {
+      "operationId": "partyChecksCompaniesCheck",
+      "method": "POST",
+      "path": "/api/v1/companies/{companyId}/party-checks",
+      "description": "Check a company now with every register that applies and is switched on. A deactivated or erased company is refused.",
+      "permission": "PartyChecks.Checks.Run",
+      "tenancy": "tenantScoped",
+      "entity": "PartyCheck"
+    },
+    {
+      "operationId": "partyChecksList",
+      "method": "GET",
+      "path": "/api/v1/party-checks",
+      "description": "The checks of the current tenant, newest first; filter[result], filter[provider] and filter[companyId].",
+      "permission": "PartyChecks.Checks.Read",
+      "tenancy": "tenantScoped",
+      "entity": "PartyCheck"
+    }
+  ],
   "localization": {
     "defaultCulture": "en",
     "resources": [

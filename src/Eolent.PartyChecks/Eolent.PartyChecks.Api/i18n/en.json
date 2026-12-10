@@ -1,1 +1,3 @@
-{}
+{
+  "PartyChecks.Check.CompanyNotActive.Detail": "The company is deactivated or erased and cannot be checked."
+}

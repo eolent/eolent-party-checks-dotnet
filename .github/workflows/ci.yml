@@ -91,3 +91,23 @@ jobs:
           -override license-overrides.json
           -ignore license-ignored-packages.json
           -o Table
+
+  # Every requirement of the module's PRD has a test that names it (hub docs/prd/README.md).
+  # The hub commit is pinned, so a change of the PRD reaches this check as a deliberate update of HUB_REF.
+  requirements:
+    name: requirements have tests
+    runs-on: ubuntu-latest
+    env:
+      HUB_REF: 8a97cb41910565a8e37d6fbe5f4388a36fe841df
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: eolent/eolent
+          ref: ${{ env.HUB_REF }}
+          path: hub
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Party checks
+        run: node hub/scripts/requirements-check.mjs hub/docs/prd/party-checks.md tests/Eolent.PartyChecks.Tests tests/Shared/PartyChecksContract --module party-checks --fail-on-missing

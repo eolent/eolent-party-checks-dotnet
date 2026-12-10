@@ -15,7 +15,9 @@ Eolent.PartyChecks.sln
 Directory.Build.props       shared settings, package metadata, the one version of this repository's packages
 Directory.Packages.props    every dependency version; EolentKernelVersion and EolentPartiesVersion
 src/Eolent.PartyChecks/     the module: five layer projects and the package Eolent.PartyChecks
-tests/Eolent.PartyChecks.Tests
+tests/Eolent.PartyChecks.Tests          the module's tests, the architecture rules, the data contract on real databases and the recorded answers
+tests/Shared/PartyChecksContract        what only a real database shows
+openapi/party-checks.v1.json            the golden OpenAPI description; eolent-party-checks-react generates its types from it
 build/                      the package checks and the release gate, as in the kernel
 ```
 
@@ -33,6 +35,10 @@ One version for all of Eolent (hub ADR 0013, amended): the module is released wi
 6. No test calls a register. Answers of VIES and ARES are files under `tests/Eolent.PartyChecks.Tests/recorded`.
 7. Keep pull requests small and tied to one plan item.
 8. This repository is public. A file, test or commit message names no customer, employer, internal project or private repository, and holds no path of a machine.
+
+## Tests
+
+Every test of a PRD requirement names it with `[Trait("requirement", "W1")]`; CI runs the hub's `scripts/requirements-check.mjs` and fails on a requirement without a test. Database tests carry `Category=Database` and `Database=<name>` and need Docker.
 
 ## Standards
 

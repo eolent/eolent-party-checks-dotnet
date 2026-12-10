@@ -1,5 +1,10 @@
 # Eolent.PartyChecks
 
-> The Party checks add-on module of Eolent for .NET.
+> The Party checks add-on module of Eolent for .NET: asks VIES and ARES about the VAT and registration numbers of the companies of the Parties module. Specification: https://github.com/eolent/eolent/blob/main/docs/prd/party-checks.md
 
-Not built yet: the module is empty. Specification: https://github.com/eolent/eolent/blob/main/docs/prd/party-checks.md
+- Add: `modules.AddModule(new PartyChecksModule())` next to `PartiesModule`, `app.MapEolentPartyChecks()`, `new PartyChecksModel()` in the context's models, a migration.
+- Settings: `PartyChecks.Providers` (tenant, default empty = no call; `vies,ares`), `PartyChecks.Recheck.Enabled`, `PartyChecks.Recheck.Days`, `PartyChecks.Vies.BaseAddress`, `PartyChecks.Ares.BaseAddress` (deployment).
+- Permissions: `PartyChecks.Checks.Read`, `PartyChecks.Checks.Run`, `PartyChecks.Jobs.Run`.
+- Operations: `GET /api/v1/party-checks`, `GET` and `POST /api/v1/companies/{companyId}/party-checks`.
+- Jobs: `PartyChecks.Retry` (hourly), `PartyChecks.Recheck` (daily).
+- Event: `party-checks.check.invalidated` {checkId, companyId, provider}.
