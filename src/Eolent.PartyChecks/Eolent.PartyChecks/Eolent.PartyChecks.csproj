@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Eolent.PartyChecks</RootNamespace>
+    <Description>The Eolent Party checks module: install this package and add PartyChecksModule.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eolent.PartyChecks.Api\Eolent.PartyChecks.Api.csproj" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Application\Eolent.PartyChecks.Application.csproj" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Contracts\Eolent.PartyChecks.Contracts.csproj" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Domain\Eolent.PartyChecks.Domain.csproj" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Infrastructure\Eolent.PartyChecks.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

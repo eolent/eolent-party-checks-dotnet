@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Eolent.PartyChecks.Infrastructure</RootNamespace>
+    <Description>The Party checks module's store over EF Core and its calls to the registers.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Eolent.Kernel.Data" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Application\Eolent.PartyChecks.Application.csproj" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Domain\Eolent.PartyChecks.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

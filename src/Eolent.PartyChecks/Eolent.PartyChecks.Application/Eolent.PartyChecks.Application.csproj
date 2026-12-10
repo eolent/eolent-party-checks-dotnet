@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Eolent.PartyChecks.Application</RootNamespace>
+    <Description>Use cases of the Party checks module.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Eolent.Kernel" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Contracts\Eolent.PartyChecks.Contracts.csproj" />
+    <ProjectReference Include="..\Eolent.PartyChecks.Domain\Eolent.PartyChecks.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

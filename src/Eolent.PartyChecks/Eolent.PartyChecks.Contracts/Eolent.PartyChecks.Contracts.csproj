@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Eolent.PartyChecks.Contracts</RootNamespace>
+    <Description>What other modules may use of the Party checks module: its event.</Description>
+  </PropertyGroup>
+
+
+</Project>
