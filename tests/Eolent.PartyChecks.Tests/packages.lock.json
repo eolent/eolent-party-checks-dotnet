@@ -4,25 +4,26 @@
     "net10.0": {
       "Eolent.Architecture": {
         "type": "Direct",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "rEEc62E2yIA/mAEax+MxFYmwPkz3jvezzC9fV9Ss8JjqxGBAAK/jymN2621jpyHrk/wJp3AaMsyCR9DoFvL55Q==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "ITT3RUQUl1Kz9Y+DQoVcAvCnWG5ch1nMB5NJ73yAp7gRqelLRvfLlK2oLike0X5veVMj/PAkDwhfDVEdf1HRmQ==",
         "dependencies": {
           "Microsoft.CodeAnalysis.BannedApiAnalyzers": "5.6.0"
         }
       },
       "Eolent.Kernel.Testing": {
         "type": "Direct",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "F/9AKaH11Fh3PgH4Auev75QtQcc0qp2YC0ShttQXyx/8wibEZ6SKG+WYj0gKvP/DjAxkUggp/a0GNYNhRJCA1A==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "Df1ek2k5X4glvP8/AMcsRZmuKatAmil0Ptc3qhYBczODEG1oVxJybIxwhkhWi4HX30eE7NdqnTU6oyBwkNAwIw==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel": "0.2.0-alpha.7",
-          "Eolent.Kernel.AspNetCore": "0.2.0-alpha.7",
+          "Eolent.Kernel": "0.2.0-alpha.9",
+          "Eolent.Kernel.AspNetCore": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.15",
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
           "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
           "PublicHoliday": "4.0.2"
@@ -30,12 +31,12 @@
       },
       "Eolent.Kernel.Testing.Data.PostgreSql": {
         "type": "Direct",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "T1epL/KmC6fZi42lgET1SVT74G+g+eNtC/D+pyS3m7gBd9r7M/KxNTgXg5cp1RaWMqAXw97hN5ywKktr19sRkw==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "1qeBsCkdXS2gDTqXvZsO91s8l7DrEtvgYCBfb4Q5rYcXcBawpVUyrHGcyaxaeLZpT+omALPXIE84qOE8a8Mr0Q==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel.Data.PostgreSql": "0.2.0-alpha.7",
+          "Eolent.Kernel.Data.PostgreSql": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.15",
@@ -55,12 +56,12 @@
       },
       "Eolent.Kernel.Testing.Data.SqlServer": {
         "type": "Direct",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "zOYx+ICqfwvdQGkHhUhBGaRNVIGv8ZCjvNXX/zKLo1ly08u1MsW3UjhC/1jWg8XhLn4agl9D2qtpECQcNFsLiw==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "uSvLWxI1YWSP1HKMThgUmGPGriBHvAe+CzHn9ggJJhVZ7HbyZD1qbFuDphsVBb1QajelOQPgoEroSf8hNfXcxw==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel.Data.SqlServer": "0.2.0-alpha.7",
+          "Eolent.Kernel.Data.SqlServer": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.15",
@@ -80,19 +81,20 @@
       },
       "Eolent.Parties": {
         "type": "Direct",
-        "requested": "[0.2.0-alpha.6, )",
-        "resolved": "0.2.0-alpha.6",
-        "contentHash": "k9NXQ0AnKqqmUvHDDiCJcLz0gYe4BwecCokKnj/ThdR3LsgqHAvtPqLDQ+lc2vWFlUSFQzbNFNREgaD0j5xKTg==",
+        "requested": "[0.2.0-alpha.8, )",
+        "resolved": "0.2.0-alpha.8",
+        "contentHash": "0iU8MtV+oFO4bYtfoC1rxrJTWrjHoZVZVhGBsz9PgjO2BfZ6DeORKsycXNQPQAy8ld7BrG3b6eEKrCikz29ptQ==",
         "dependencies": {
-          "Eolent.Kernel": "0.2.0-alpha.6",
-          "Eolent.Kernel.AspNetCore": "0.2.0-alpha.6",
-          "Eolent.Kernel.Data": "0.2.0-alpha.6",
-          "Eolent.Kernel.Validation": "0.2.0-alpha.6",
-          "Eolent.Parties.Api": "0.2.0-alpha.6",
-          "Eolent.Parties.Application": "0.2.0-alpha.6",
-          "Eolent.Parties.Contracts": "0.2.0-alpha.6",
-          "Eolent.Parties.Domain": "0.2.0-alpha.6",
-          "Eolent.Parties.Infrastructure": "0.2.0-alpha.6"
+          "Eolent.Kernel": "0.2.0-alpha.8",
+          "Eolent.Kernel.AspNetCore": "0.2.0-alpha.8",
+          "Eolent.Kernel.Data": "0.2.0-alpha.8",
+          "Eolent.Kernel.Validation": "0.2.0-alpha.8",
+          "Eolent.Parties.Api": "0.2.0-alpha.8",
+          "Eolent.Parties.Application": "0.2.0-alpha.8",
+          "Eolent.Parties.Contracts": "0.2.0-alpha.8",
+          "Eolent.Parties.Domain": "0.2.0-alpha.8",
+          "Eolent.Parties.Infrastructure": "0.2.0-alpha.8",
+          "Microsoft.Bcl.Cryptography": "10.0.16"
         }
       },
       "Microsoft.AspNetCore.TestHost": {
@@ -232,11 +234,11 @@
       },
       "Eolent.Kernel.Data.PostgreSql": {
         "type": "Transitive",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "yiWB4ZoKE5kbZJRODcu5Fc2ieRKTb0lr3SMucjKlNMQ+MHLE0CWTzcTCcPt9M2IleuxD3AQEtU6EyPTQfB9nOA==",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "CB9xe6eseuz0eL1KZ9dSi3e+1+cD3BWnMP5ZllNq+PcnZJIBjaiOn+KvXt9SrLFQTdyYk/M27ATuuuH4P1DihQ==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel.Data": "0.2.0-alpha.7",
+          "Eolent.Kernel.Data": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.15",
@@ -255,11 +257,11 @@
       },
       "Eolent.Kernel.Data.SqlServer": {
         "type": "Transitive",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "z9Ge/3rVqm7hXlj+BGSouNK05IWkxoq/DGyaVJBPwmIUK85iK52vktskVo9VLF4lKqtsAjLBW5FuXXhnpnRXTA==",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "laBo3N8dtZAj/m3OMnJAeoh63QfBhsp9xgt4cWL3MHLdKY6AmWGE8tK0hqxc0OqdA/s8L81hB+xpQnj557y12A==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel.Data": "0.2.0-alpha.7",
+          "Eolent.Kernel.Data": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.15",
@@ -278,48 +280,49 @@
       },
       "Eolent.Parties.Api": {
         "type": "Transitive",
-        "resolved": "0.2.0-alpha.6",
-        "contentHash": "tVHJAPLEalZoMoZYWZasuaGr9pchy77KHyPQPC/aP8bH5BsM5AEItQq7Jso8FzMzdfQGAp/kx0bNpk3h9HZ3VQ==",
+        "resolved": "0.2.0-alpha.8",
+        "contentHash": "QFVZRcx3vE6XWRupa8aFPx00ljktkF29imRyh5izjcRHRhuWZvYiKyxm2BZ4st+0Eauq2zRwGxjKFE4cJRwObw==",
         "dependencies": {
-          "Eolent.Kernel": "0.2.0-alpha.6",
-          "Eolent.Kernel.AspNetCore": "0.2.0-alpha.6",
-          "Eolent.Kernel.Data": "0.2.0-alpha.6",
-          "Eolent.Kernel.Validation": "0.2.0-alpha.6",
-          "Eolent.Parties.Application": "0.2.0-alpha.6",
-          "Eolent.Parties.Contracts": "0.2.0-alpha.6",
-          "Eolent.Parties.Infrastructure": "0.2.0-alpha.6"
+          "Eolent.Kernel": "0.2.0-alpha.8",
+          "Eolent.Kernel.AspNetCore": "0.2.0-alpha.8",
+          "Eolent.Kernel.Data": "0.2.0-alpha.8",
+          "Eolent.Kernel.Validation": "0.2.0-alpha.8",
+          "Eolent.Parties.Application": "0.2.0-alpha.8",
+          "Eolent.Parties.Contracts": "0.2.0-alpha.8",
+          "Eolent.Parties.Infrastructure": "0.2.0-alpha.8",
+          "Microsoft.Bcl.Cryptography": "10.0.16"
         }
       },
       "Eolent.Parties.Application": {
         "type": "Transitive",
-        "resolved": "0.2.0-alpha.6",
-        "contentHash": "sqjh2I2cHK/tG+HXNiEh7HbAqpwgYJnN+zDY9nV7i196jBZ1f7zuwxsCfnbGP6aSuowLQw6iRtp+razD1gLkMQ==",
+        "resolved": "0.2.0-alpha.8",
+        "contentHash": "xXzMhmy+rChCLxo5Z420ISN/5SbCFa6wnTyRYXrraLMNZ34pTEVs05Q96bdizIAgFzAZffGAEvY7WiHx76zSbg==",
         "dependencies": {
-          "Eolent.Kernel": "0.2.0-alpha.6",
-          "Eolent.Kernel.Validation": "0.2.0-alpha.6",
-          "Eolent.Parties.Contracts": "0.2.0-alpha.6",
-          "Eolent.Parties.Domain": "0.2.0-alpha.6"
+          "Eolent.Kernel": "0.2.0-alpha.8",
+          "Eolent.Kernel.Validation": "0.2.0-alpha.8",
+          "Eolent.Parties.Contracts": "0.2.0-alpha.8",
+          "Eolent.Parties.Domain": "0.2.0-alpha.8"
         }
       },
       "Eolent.Parties.Domain": {
         "type": "Transitive",
-        "resolved": "0.2.0-alpha.6",
-        "contentHash": "E6SGgFxWYR7R9UhOrgdrs0CVC+RuS+Jd32hks2TPeHZ6YvFlDme1rON5SDQFteW2ix2V8rRKztQr40vJlQMKqw==",
+        "resolved": "0.2.0-alpha.8",
+        "contentHash": "APNZX1Mb512m5sePvORvp+aYFGyX5+7FohXfge0Dvg1/++VzePLgzWlubpq6o8wYab8b5fBh0kx5fC+APlcoig==",
         "dependencies": {
-          "Eolent.Kernel": "0.2.0-alpha.6"
+          "Eolent.Kernel": "0.2.0-alpha.8"
         }
       },
       "Eolent.Parties.Infrastructure": {
         "type": "Transitive",
-        "resolved": "0.2.0-alpha.6",
-        "contentHash": "SawXB8T84k42y/iowGm1sdnUjiTt4pSD1uKM8Yp3VPVtK7nH1kdML1iGvHri9CUcb+LOFmkvryshkKXlcDjBiw==",
+        "resolved": "0.2.0-alpha.8",
+        "contentHash": "JQkqNDlc66anYEivzTY9G7wJf/u/Q7Anqf9alsU6pH8FcV906YwEnHMpPygvr+CHglgR1Yn+BSHeBPsE4ncKIQ==",
         "dependencies": {
-          "Eolent.Kernel": "0.2.0-alpha.6",
-          "Eolent.Kernel.Data": "0.2.0-alpha.6",
-          "Eolent.Kernel.Validation": "0.2.0-alpha.6",
-          "Eolent.Parties.Application": "0.2.0-alpha.6",
-          "Eolent.Parties.Contracts": "0.2.0-alpha.6",
-          "Eolent.Parties.Domain": "0.2.0-alpha.6"
+          "Eolent.Kernel": "0.2.0-alpha.8",
+          "Eolent.Kernel.Data": "0.2.0-alpha.8",
+          "Eolent.Kernel.Validation": "0.2.0-alpha.8",
+          "Eolent.Parties.Application": "0.2.0-alpha.8",
+          "Eolent.Parties.Contracts": "0.2.0-alpha.8",
+          "Eolent.Parties.Domain": "0.2.0-alpha.8"
         }
       },
       "FluentValidation": {
@@ -990,29 +993,29 @@
       "eolent.partychecks": {
         "type": "Project",
         "dependencies": {
-          "Eolent.PartyChecks.Api": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Application": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Contracts": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Domain": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Infrastructure": "[0.2.0-alpha.7, )"
+          "Eolent.PartyChecks.Api": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Application": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Contracts": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Domain": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Infrastructure": "[0.2.0-alpha.9, )"
         }
       },
       "eolent.partychecks.api": {
         "type": "Project",
         "dependencies": {
-          "Eolent.Kernel": "[0.2.0-alpha.7, )",
-          "Eolent.Kernel.AspNetCore": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Application": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Infrastructure": "[0.2.0-alpha.7, )"
+          "Eolent.Kernel": "[0.2.0-alpha.9, )",
+          "Eolent.Kernel.AspNetCore": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Application": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Infrastructure": "[0.2.0-alpha.9, )"
         }
       },
       "eolent.partychecks.application": {
         "type": "Project",
         "dependencies": {
-          "Eolent.Kernel": "[0.2.0-alpha.7, )",
-          "Eolent.Parties.Contracts": "[0.2.0-alpha.6, )",
-          "Eolent.PartyChecks.Contracts": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Domain": "[0.2.0-alpha.7, )"
+          "Eolent.Kernel": "[0.2.0-alpha.9, )",
+          "Eolent.Parties.Contracts": "[0.2.0-alpha.8, )",
+          "Eolent.PartyChecks.Contracts": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Domain": "[0.2.0-alpha.9, )"
         }
       },
       "eolent.partychecks.contracts": {
@@ -1021,23 +1024,23 @@
       "eolent.partychecks.domain": {
         "type": "Project",
         "dependencies": {
-          "Eolent.Kernel": "[0.2.0-alpha.7, )"
+          "Eolent.Kernel": "[0.2.0-alpha.9, )"
         }
       },
       "eolent.partychecks.infrastructure": {
         "type": "Project",
         "dependencies": {
-          "Eolent.Kernel.Data": "[0.2.0-alpha.7, )",
-          "Eolent.Kernel.Http": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Application": "[0.2.0-alpha.7, )",
-          "Eolent.PartyChecks.Domain": "[0.2.0-alpha.7, )"
+          "Eolent.Kernel.Data": "[0.2.0-alpha.9, )",
+          "Eolent.Kernel.Http": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Application": "[0.2.0-alpha.9, )",
+          "Eolent.PartyChecks.Domain": "[0.2.0-alpha.9, )"
         }
       },
       "Eolent.Kernel": {
         "type": "CentralTransitive",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "db+7AQHAvJbItl/YiduZGNyiWOvGiP+JF703xxI2g2oMLBdNdu+S8atkYxeoSEkjcS0TsWP6WKnpVkxjY/yD+g==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "8lTuo6sczTuvV1xgNlvYsf8NLWzu6/6HCzYUWdrQ1DhNgcdS2RJddQbXkOYsG1JDdgLi6LACsLBU8EUtX1Yq4g==",
         "dependencies": {
           "Cronos": "0.13.0",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
@@ -1055,15 +1058,16 @@
       },
       "Eolent.Kernel.AspNetCore": {
         "type": "CentralTransitive",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "vTZk+1fdtWBIL+sehFPrpfud5+fQiBuFz+97uWxREk7E5FWuLk8wMp4i6dr9PKP66ZZ5aFFf23RftdKol000VA==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "uJ1qLMEKzeN9Cw2cljVRLSg3FJXW7z1fqcGgEPU02L+XDN17oAXHbenROzZpcsuADogxLdH1Wx2PXKOmYptGRw==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel": "0.2.0-alpha.7",
+          "Eolent.Kernel": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.15",
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
           "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
           "PublicHoliday": "4.0.2"
@@ -1071,12 +1075,12 @@
       },
       "Eolent.Kernel.Data": {
         "type": "CentralTransitive",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "g95OjOkGEuuRBl1u71WUKCSIqfiXpQyhLpvb4SSmhVtguGb0eRAtzaPYHIioV9ssHshfuimmGmuUgNay5UZWzg==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "W5M3P7AsMeQ/haRld1YCx1qhQHxt/VbQs4RS+VBGWVJ891RKVnJgi2ZEnUpLpH+dUpdOjCsb+19nsLE9qFvEew==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel": "0.2.0-alpha.7",
+          "Eolent.Kernel": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.15",
@@ -1094,12 +1098,12 @@
       },
       "Eolent.Kernel.Http": {
         "type": "CentralTransitive",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "UKjItKOEO/i/jWJe4cj4D4JHRIwO6GbGYHxbj9JxJOyrmbHyAoe365T66Fh0OToW/UOMb2hOKPWNTWzrqJLT7g==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "ehSwxL0dALh3yd4MCZLuogKi+UfpyR6AOvtwpwFKnCrDWtHVDUSLbPn0YbMVbAyq5crzQw7V2YLT/xTnXCWw6Q==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel": "0.2.0-alpha.7",
+          "Eolent.Kernel": "0.2.0-alpha.9",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
           "Microsoft.Extensions.Configuration": "10.0.15",
@@ -1116,12 +1120,12 @@
       },
       "Eolent.Kernel.Validation": {
         "type": "CentralTransitive",
-        "requested": "[0.2.0-alpha.7, )",
-        "resolved": "0.2.0-alpha.7",
-        "contentHash": "OvftAJ2Wu5LQwb6LXYiHZqJ2CMeNasnr5pctbmlPWBMh4H/CQs9teBBCPA2R46Ymxx1GM4kRnxxiEiZwkvU2tw==",
+        "requested": "[0.2.0-alpha.9, )",
+        "resolved": "0.2.0-alpha.9",
+        "contentHash": "bsAhol754xDrH3LSOuZgostIXKjLr7fV6chhs1A1EhNcBhOZACRcK1DjZPh/CC8HU6P4a8Gw2Fo6qY6kF8V1GA==",
         "dependencies": {
           "Cronos": "0.13.0",
-          "Eolent.Kernel": "0.2.0-alpha.7",
+          "Eolent.Kernel": "0.2.0-alpha.9",
           "FluentValidation": "12.2.0",
           "LateApexEarlySpeed.Json.Schema": "5.0.0",
           "MessageFormat": "8.0.0",
@@ -1138,9 +1142,9 @@
       },
       "Eolent.Parties.Contracts": {
         "type": "CentralTransitive",
-        "requested": "[0.2.0-alpha.6, )",
-        "resolved": "0.2.0-alpha.6",
-        "contentHash": "6swogaE8Tl78z+incEA6HIDrk+C6o+wuER207dkWOZv9yn3hEyadzAudoXsxmTBtiISoikwxeIPzLGzbnffQvg=="
+        "requested": "[0.2.0-alpha.8, )",
+        "resolved": "0.2.0-alpha.8",
+        "contentHash": "YAshqQW5bIubQUpUB0NKmXj3wbPtY0prZ9GYw2E24oeOZWlC6//+ZZthNgNvLGc+d5TNJBJJ6C/QkmEbS+IhCw=="
       },
       "Microsoft.Bcl.Cryptography": {
         "type": "CentralTransitive",
