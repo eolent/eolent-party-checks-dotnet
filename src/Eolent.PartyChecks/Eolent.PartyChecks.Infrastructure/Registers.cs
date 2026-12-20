@@ -5,6 +5,7 @@ using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
+using Eolent.Kernel.Outgoing;
 using Eolent.PartyChecks.Application;
 using Eolent.PartyChecks.Domain;
 using Microsoft.Extensions.Logging;
@@ -62,9 +63,11 @@ public abstract partial class RegisterClient : IPartyCheckProvider
         catch (Exception exception) when (!cancellationToken.IsCancellationRequested)
 #pragma warning restore CA1031
         {
-            var failure = exception.GetType().Name;
+            // A kernel client throws OutgoingCallException (0.2.0-alpha.12): what went wrong with the call is its inner exception.
+            var cause = exception is OutgoingCallException { InnerException: { } inner } ? inner : exception;
+            var failure = cause.GetType().Name;
             LogUnavailable(_logger, Name, failure, null);
-            return Unavailable(failure.Contains("Timeout", StringComparison.Ordinal) || exception is OperationCanceledException ? "timeout" : "no answer");
+            return Unavailable(failure.Contains("Timeout", StringComparison.Ordinal) || cause is OperationCanceledException ? "timeout" : "no answer");
         }
     }
 
