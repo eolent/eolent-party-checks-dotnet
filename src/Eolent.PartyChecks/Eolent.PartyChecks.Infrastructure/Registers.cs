@@ -5,10 +5,10 @@ using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
+using Eolent.Kernel.Outgoing;
 using Eolent.PartyChecks.Application;
 using Eolent.PartyChecks.Domain;
 using Microsoft.Extensions.Logging;
-using Eolent.Kernel.Outgoing;
 
 namespace Eolent.PartyChecks.Infrastructure;
 
