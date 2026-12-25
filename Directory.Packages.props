@@ -10,7 +10,7 @@
          of the hub states the supported range, >=0.2.0-alpha.7 <0.3.0). The nightly workflow overrides it with a build of the kernel's main branch. -->
     <EolentKernelVersion Condition="'$(EolentKernelVersion)' == ''">0.2.0-alpha.15</EolentKernelVersion>
     <!-- The release of the Parties add-on whose Contracts this module reads (and whose module the tests host). -->
-    <EolentPartiesVersion>0.2.0-alpha.8</EolentPartiesVersion>
+    <EolentPartiesVersion>0.2.0-alpha.15</EolentPartiesVersion>
   </PropertyGroup>
 
   <ItemGroup>

@@ -1,13 +1,13 @@
 {
   "manifestVersion": "0.2",
   "name": "party-checks",
-  "version": "0.2.0-alpha.9",
+  "version": "0.2.0-alpha.15",
   "displayName": "Party checks",
   "description": "Asks the official registers about the VAT and registration numbers of the companies of Parties, keeps what they answered and says when something that was valid no longer is (PRD docs/prd/party-checks.md in the hub).",
   "dependencies": [
     {
       "name": "parties",
-      "versionRange": ">=0.2.0-alpha.6 <0.3.0"
+      "versionRange": ">=0.2.0-alpha.15 <0.3.0"
     }
   ],
   "permissions": [
