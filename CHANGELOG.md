@@ -4,9 +4,9 @@ Every released version of the `Eolent.PartyChecks*` packages, newest first. Whil
 
 ## Unreleased
 
-## 0.2.0-alpha.9
+## 0.2.0-alpha.15
 
-**First release:** the module has not been published before, so there is nothing to upgrade from. Add `Eolent.PartyChecks` `0.2.0-alpha.9` to `Directory.Packages.props` of an application on the kernel `0.2.0-alpha.9` (`0.2` minor), then follow the README.
+**First release:** the module has not been published before, so there is nothing to upgrade from. Add `Eolent.PartyChecks` `0.2.0-alpha.15` to `Directory.Packages.props` of an application on the kernel `0.2.0-alpha.15` (`0.2` minor) with `Eolent.Parties` `0.2.0-alpha.15`, then follow the README.
 
 ### Added
 

@@ -33,9 +33,9 @@
       },
       "Eolent.Parties.Contracts": {
         "type": "Direct",
-        "requested": "[0.2.0-alpha.8, )",
-        "resolved": "0.2.0-alpha.8",
-        "contentHash": "YAshqQW5bIubQUpUB0NKmXj3wbPtY0prZ9GYw2E24oeOZWlC6//+ZZthNgNvLGc+d5TNJBJJ6C/QkmEbS+IhCw=="
+        "requested": "[0.2.0-alpha.15, )",
+        "resolved": "0.2.0-alpha.15",
+        "contentHash": "yBJ/Hc/am6FGVI0iq0GtuMWQx+HC2yjrTdDG7s/Dnlf+PtzB60FomBJ/E9IDj1et4GjAD2MbXoFTlLUiMlAu1w=="
       },
       "Cronos": {
         "type": "Transitive",

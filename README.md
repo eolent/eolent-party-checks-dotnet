@@ -2,7 +2,25 @@
 
 The **Party checks** add-on module of [Eolent](https://github.com/eolent/eolent): it asks the official registers (the EU's VIES for VAT numbers, the Czech ARES for registration numbers) about the numbers a company carries, keeps what they answered, and says when something that was valid no longer is. It never stands in the way of working with a company. It is an extension module of the [Parties](https://github.com/eolent/eolent-parties-dotnet) add-on.
 
-Not released yet.
+> **Status: alpha.** First released as `0.2.0-alpha.15`, with the kernel's version (one version for all of Eolent, hub ADR 0024). While the version is `0.x` a breaking change is allowed but is recorded in the [CHANGELOG](CHANGELOG.md).
+
+## Install
+
+In an application made with `dotnet new eolent-saas` (or `eolent new`), with the kernel and Parties at the same version:
+
+```xml
+<!-- Directory.Packages.props -->
+<PackageVersion Include="Eolent.Parties" Version="0.2.0-alpha.15" />
+<PackageVersion Include="Eolent.PartyChecks" Version="0.2.0-alpha.15" />
+
+<!-- the host project -->
+<PackageReference Include="Eolent.Parties" />
+<PackageReference Include="Eolent.PartyChecks" />
+```
+
+| Version of `Eolent.PartyChecks` | Kernel (`Eolent.Kernel*`) | Parties (`Eolent.Parties*`) |
+|---|---|---|
+| `0.2.0-alpha.15` | `>=0.2.0-alpha.15 <0.3.0` | `>=0.2.0-alpha.15 <0.3.0` |
 
 **No register is called until a tenant names one** in the setting `PartyChecks.Providers` (`vies,ares`). It is empty by default because the usage terms of VIES and ARES have not been read yet: read them before you switch a register on.
 
