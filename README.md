@@ -11,7 +11,7 @@ In an application made with `dotnet new eolent-saas` (or `eolent new`), with the
 ```xml
 <!-- Directory.Packages.props -->
 <PackageVersion Include="Eolent.Parties" Version="0.2.0-alpha.15" />
-<PackageVersion Include="Eolent.PartyChecks" Version="0.2.0-alpha.15" />
+<PackageVersion Include="Eolent.PartyChecks" Version="0.2.0-alpha.16" />
 
 <!-- the host project -->
 <PackageReference Include="Eolent.Parties" />
@@ -20,6 +20,7 @@ In an application made with `dotnet new eolent-saas` (or `eolent new`), with the
 
 | Version of `Eolent.PartyChecks` | Kernel (`Eolent.Kernel*`) | Parties (`Eolent.Parties*`) |
 |---|---|---|
+| `0.2.0-alpha.16` | `>=0.2.0-alpha.16 <0.3.0` | `>=0.2.0-alpha.15 <0.3.0` |
 | `0.2.0-alpha.15` | `>=0.2.0-alpha.15 <0.3.0` | `>=0.2.0-alpha.15 <0.3.0` |
 
 **No register is called until a tenant names one** in the setting `PartyChecks.Providers` (`vies,ares`). It is empty by default because the usage terms of VIES and ARES have not been read yet: read them before you switch a register on.
