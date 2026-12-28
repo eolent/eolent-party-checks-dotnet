@@ -10,8 +10,8 @@ In an application made with `dotnet new eolent-saas` (or `eolent new`), with the
 
 ```xml
 <!-- Directory.Packages.props -->
-<PackageVersion Include="Eolent.Parties" Version="0.2.0-alpha.18" />
-<PackageVersion Include="Eolent.PartyChecks" Version="0.2.0-alpha.18" />
+<PackageVersion Include="Eolent.Parties" Version="0.2.0-alpha.19" />
+<PackageVersion Include="Eolent.PartyChecks" Version="0.2.0-alpha.19" />
 
 <!-- the host project -->
 <PackageReference Include="Eolent.Parties" />
@@ -20,6 +20,7 @@ In an application made with `dotnet new eolent-saas` (or `eolent new`), with the
 
 | Version of `Eolent.PartyChecks` | Kernel (`Eolent.Kernel*`) | Parties (`Eolent.Parties*`) |
 |---|---|---|
+| `0.2.0-alpha.19` | `>=0.2.0-alpha.19 <0.3.0` | `>=0.2.0-alpha.19 <0.3.0` |
 | `0.2.0-alpha.18` | `>=0.2.0-alpha.18 <0.3.0` | `>=0.2.0-alpha.18 <0.3.0` |
 | `0.2.0-alpha.17` | `>=0.2.0-alpha.17 <0.3.0` | `>=0.2.0-alpha.17 <0.3.0` |
 | `0.2.0-alpha.15` | `>=0.2.0-alpha.15 <0.3.0` | `>=0.2.0-alpha.15 <0.3.0` |
